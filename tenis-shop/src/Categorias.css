@@ -1,0 +1,27 @@
+.categorias {
+  padding: 80px 40px;
+}
+
+.categorias h1 {
+  margin-bottom: 30px;
+}
+
+.categorias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.categoria-card {
+  background: #111;
+  color: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.categoria-card:hover {
+  background: #ff4d4d;
+}

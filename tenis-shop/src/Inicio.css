@@ -1,0 +1,42 @@
+.inicio {
+  padding-top: 60px;
+}
+
+.banner {
+  height: 60vh;
+  background: linear-gradient(to right, #111, #333);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.banner-content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.banner-content button {
+  padding: 12px 25px;
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+section {
+  padding: 40px;
+}
+
+section h2 {
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
